@@ -1,0 +1,36 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #0d0a18;
+  height: 100%;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: Georgia, 'Times New Roman', serif;
+}
+
+#stage {
+  width: 1280px;
+  max-width: 100vw;
+}
+
+#game {
+  display: block;
+  width: 1280px;
+  max-width: 100vw;
+  height: auto;
+  background: #141021;
+  cursor: pointer;
+  box-shadow: 0 0 60px rgba(0, 0, 0, 0.8);
+}
+
+#hint {
+  color: #8f86ad;
+  font-size: 13px;
+  text-align: center;
+  padding: 8px 12px 0 12px;
+  letter-spacing: 0.02em;
+}
